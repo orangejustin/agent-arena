@@ -1,0 +1,4 @@
+# Never commit run outputs — they may contain private repo diffs/logs.
+runs/
+__pycache__/
+*.pyc
